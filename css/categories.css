@@ -1,0 +1,20 @@
+/* Categories Selection Styles */
+.category-btn {
+  transition: all 0.2s ease-in-out;
+  border: 1px solid #e9ecef;
+  background-color: #f8f9fa;
+  color: #495057;
+  font-weight: 500;
+}
+
+.category-btn:hover {
+  background-color: #e9ecef;
+  color: #212529;
+}
+
+.category-btn.active {
+  background-color: #212529 !important;
+  color: #ffffff !important;
+  border-color: #212529 !important;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
